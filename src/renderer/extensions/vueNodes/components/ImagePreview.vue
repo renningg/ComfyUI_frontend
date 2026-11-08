@@ -437,7 +437,7 @@ async function handleOpenLayerEditor() {
 
 function handleDownload() {
   try {
-    downloadFile(currentImageUrl.value)
+    downloadFile(currentImageUrl.value, undefined, 'node_preview')
   } catch {
     toast.error(t('g.error'), {
       description: t('g.failedToDownloadImage')
